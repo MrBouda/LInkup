@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "aescripts-cep-license": "github:aescripts/aescripts-CEP-licensing-framework"
+  }
+}
